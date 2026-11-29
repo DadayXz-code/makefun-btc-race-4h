@@ -1,0 +1,1 @@
+{"description":"Dual-mode cbBTC 1-minute scalper for make.fun's BTC scalp race bounty","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"makefun-btc-race-4h","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
